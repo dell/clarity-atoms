@@ -29,6 +29,9 @@ export type { CheckboxProps, SVGCheckboxProps } from './Checkbox';
 export { Radio } from './Radio';
 export type { RadioProps, RadioNode, RadioGroupProp } from './Radio';
 
+export { TextField } from './TextField';
+export type { TextFieldProps } from './TextField';
+
 /* ------------------------------------------------------------------ *
  * Date & time
  * ------------------------------------------------------------------ */

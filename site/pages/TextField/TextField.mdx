@@ -1,0 +1,28 @@
+import { TextFieldExample } from '../TextFieldExample';
+
+# TextField
+
+TextField lets users enter and edit a single line of text. Use it for short,
+free-form input such as names, emails, search terms, or numeric values.
+
+## UX Principles
+
+### Always provide a label
+A visible label tells users what to enter and keeps the field accessible.
+Avoid relying on the placeholder alone — it disappears once typing begins.
+
+### Show validation inline
+Surface errors next to the field with a clear, actionable message. Use the
+`error` prop to switch the field into its error state and describe how to fix it.
+
+### Use hints sparingly
+A short `hint` can clarify format or intent, but keep it brief so it does not
+compete with the label.
+
+### Reach for prefix / suffix for context
+Icons or units (currency, measurement) inside the field help users understand
+the expected value without extra labels.
+
+## Example
+
+<TextFieldExample />
