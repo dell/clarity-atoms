@@ -9,6 +9,7 @@ import DialogDocs from '../pages/Dialog/Dialog.mdx';
 import DropdownDocs from '../pages/Dropdown/Dropdown.mdx';
 import RadioDocs from '../pages/Radio/Radio.mdx';
 import SimpleSelectDocs from '../pages/SimpleSelect/SimpleSelect.mdx';
+import TextareaDocs from '../pages/Textarea/Textarea.mdx';
 import TextFieldDocs from '../pages/TextField/TextField.mdx';
 
 import { Home } from './Home';
@@ -38,6 +39,7 @@ export function AppRouter(props: AppRouterProps) {
         <RadioDocs path='/radio' />
         <SimpleSelectDocs path='/simple-select' />
         <TextFieldDocs path='/textfield' />
+        <TextareaDocs path='/textarea' />
       </Router>
     </div>
   );

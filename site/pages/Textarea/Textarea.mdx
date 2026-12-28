@@ -1,0 +1,25 @@
+import { TextareaExample } from '../TextareaExample';
+
+# Textarea
+
+Textarea lets users enter and edit multiple lines of text. Use it for longer,
+free-form input such as comments, descriptions, notes, or messages.
+
+## UX Principles
+
+### Choose Textarea for longer input
+Use a Textarea when you expect more than a single line. For short values such as
+a name or email, prefer [TextField](/textfield).
+
+### Size to the expected content
+Set `rows` so the initial height hints at how much text is expected. Enable
+`autoResize` when the content length varies a lot and you want the field to grow
+with it.
+
+### Validate inline
+Surface limits and errors next to the field with the `error` prop, and use
+`hint` for format guidance or a character count.
+
+## Example
+
+<TextareaExample />

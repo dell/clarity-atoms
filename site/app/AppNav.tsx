@@ -41,6 +41,7 @@ export function AppNav(props: AppNavProps) {
         <NavItem href='/radio'>Radio</NavItem>
         <NavItem href='/simple-select'>Simple Select</NavItem>
         <NavItem href='/textfield'>Text Field</NavItem>
+        <NavItem href='/textarea'>Textarea</NavItem>
       </ul>
     </nav>
   );
