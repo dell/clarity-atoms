@@ -1,0 +1,31 @@
+import { TooltipExample } from '../TooltipExample';
+
+# Tooltip
+
+Tooltip shows a short, supplementary label when the user hovers or focuses an
+element. Use it to clarify an icon button, abbreviate a longer description, or
+surface a hint without taking up space.
+
+## UX Principles
+
+### Keep it brief and non-essential
+A tooltip should contain short, supplementary text. Never put essential
+information or interactive controls inside it — tooltips are not focusable and
+are hidden by default.
+
+### Trigger on hover and focus
+Tooltip appears on both pointer hover and keyboard focus, so keyboard users get
+the same information. It dismisses on blur, mouse leave, or the Escape key.
+
+### Associate it with the trigger
+The tooltip is linked to its trigger with `aria-describedby`, so screen readers
+announce it when the element receives focus. Wrap a single focusable element as
+the child.
+
+### Choose a placement that stays visible
+Use `placement` (`top`, `bottom`, `left`, `right`) to position the tooltip. It is
+clamped to the viewport so it stays on screen.
+
+## Example
+
+<TooltipExample />

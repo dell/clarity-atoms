@@ -13,6 +13,7 @@ import SpinnerDocs from '../pages/Spinner/Spinner.mdx';
 import SwitchDocs from '../pages/Switch/Switch.mdx';
 import TextareaDocs from '../pages/Textarea/Textarea.mdx';
 import TextFieldDocs from '../pages/TextField/TextField.mdx';
+import TooltipDocs from '../pages/Tooltip/Tooltip.mdx';
 
 import { Home } from './Home';
 
@@ -44,6 +45,7 @@ export function AppRouter(props: AppRouterProps) {
         <SwitchDocs path='/switch' />
         <TextFieldDocs path='/textfield' />
         <TextareaDocs path='/textarea' />
+        <TooltipDocs path='/tooltip' />
       </Router>
     </div>
   );

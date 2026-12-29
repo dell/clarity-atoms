@@ -44,6 +44,7 @@ export function AppNav(props: AppNavProps) {
         <NavItem href='/switch'>Switch</NavItem>
         <NavItem href='/textfield'>Text Field</NavItem>
         <NavItem href='/textarea'>Textarea</NavItem>
+        <NavItem href='/tooltip'>Tooltip</NavItem>
       </ul>
     </nav>
   );

@@ -41,6 +41,9 @@ export type { SwitchProps } from './Switch';
 export { Spinner } from './Spinner';
 export type { SpinnerProps, SpinnerSize } from './Spinner';
 
+export { Tooltip } from './Tooltip';
+export type { TooltipProps, TooltipPlacement } from './Tooltip';
+
 /* ------------------------------------------------------------------ *
  * Date & time
  * ------------------------------------------------------------------ */
