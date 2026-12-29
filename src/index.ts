@@ -38,6 +38,9 @@ export type { TextareaProps } from './Textarea';
 export { Switch } from './Switch';
 export type { SwitchProps } from './Switch';
 
+export { Spinner } from './Spinner';
+export type { SpinnerProps, SpinnerSize } from './Spinner';
+
 /* ------------------------------------------------------------------ *
  * Date & time
  * ------------------------------------------------------------------ */
