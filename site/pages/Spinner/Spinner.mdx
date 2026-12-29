@@ -1,0 +1,30 @@
+import { SpinnerExample } from '../SpinnerExample';
+
+# Spinner
+
+Spinner shows that a task is in progress when the wait is short and the duration
+is unknown. Use it for loading states such as fetching data or submitting a form.
+
+## UX Principles
+
+### Use for indeterminate, short waits
+A Spinner communicates "working…" without implying how long it will take. For
+longer operations with measurable progress, prefer a progress bar.
+
+### Keep context close
+Place the Spinner near the content or action it relates to (inside a button,
+beside a label, or over the region being loaded) so users know what is pending.
+
+### It is accessible by default
+Spinner renders with `role="status"` and a visually-hidden label (default
+"Loading"), so screen readers announce the busy state. Pass `label` to describe
+the specific task. It also respects `prefers-reduced-motion`.
+
+### Sizing and colour
+Use the `small` / `medium` / `large` sizes, or pass a pixel number. The Spinner
+inherits its colour from the theme's primary, and can be recoloured with `color`
+via a class.
+
+## Example
+
+<SpinnerExample />
