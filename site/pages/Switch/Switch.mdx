@@ -1,0 +1,25 @@
+import { SwitchExample } from '../SwitchExample';
+
+# Switch
+
+Switch toggles a single setting on or off, taking effect immediately. Use it for
+binary options such as enabling a feature or turning a preference on and off.
+
+## UX Principles
+
+### Use for instant, binary settings
+Reach for a Switch when a change applies right away and has two clear states. If
+the choice is part of a form that is submitted later, prefer a
+[Checkbox](/checkbox).
+
+### Label the setting, not the state
+Label the thing being toggled ("Wi-Fi"), not the current state ("Wi-Fi is on").
+The switch position already communicates the state.
+
+### Keep it operable and accessible
+Switch renders a native checkbox with `role="switch"`, so it is keyboard
+operable (Space toggles) and announced correctly by screen readers.
+
+## Example
+
+<SwitchExample />

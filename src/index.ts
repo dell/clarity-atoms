@@ -35,6 +35,9 @@ export type { TextFieldProps } from './TextField';
 export { Textarea } from './Textarea';
 export type { TextareaProps } from './Textarea';
 
+export { Switch } from './Switch';
+export type { SwitchProps } from './Switch';
+
 /* ------------------------------------------------------------------ *
  * Date & time
  * ------------------------------------------------------------------ */
